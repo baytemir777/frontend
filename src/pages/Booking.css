@@ -1,0 +1,65 @@
+﻿.booking-page {
+  width: min(900px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 4rem;
+}
+
+.booking-card {
+  padding: 2rem;
+  border-radius: 32px;
+  background: rgba(7, 15, 27, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.22);
+}
+
+.booking-kicker {
+  margin-bottom: 0.75rem;
+  color: #ffc9b0;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.booking-card h1 {
+  margin-bottom: 0.8rem;
+}
+
+.booking-description,
+.booking-status {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.booking-form {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.booking-form label span {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.booking-form input,
+.booking-form select {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  color: white;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+}
+
+.booking-submit {
+  padding: 0.95rem 1.2rem;
+  border-radius: 18px;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-strong) 100%);
+  color: white;
+  cursor: pointer;
+}
+
+.booking-status {
+  margin-top: 1rem;
+}

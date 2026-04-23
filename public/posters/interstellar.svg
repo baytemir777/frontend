@@ -1,0 +1,25 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-labelledby="title desc">
+  <title>Interstellar</title>
+  <desc>Poster card for Interstellar</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+    <linearGradient id="glass" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg)" rx="32" />
+  <circle cx="470" cy="160" r="150" fill="#ffffff" fill-opacity="0.08" />
+  <circle cx="120" cy="760" r="180" fill="#000000" fill-opacity="0.12" />
+  <rect x="42" y="42" width="516" height="816" rx="30" fill="url(#glass)" stroke="#ffffff" stroke-opacity="0.18" />
+  <text x="70" y="116" fill="#e2e8f0" font-family="Georgia, 'Times New Roman', serif" font-size="24" letter-spacing="5">NOW SHOWING</text>
+  <text x="70" y="248" fill="#e2e8f0" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-weight="700">
+    <tspan x="70" dy="0">Interstellar</tspan>
+  </text>
+  <rect x="70" y="666" width="460" height="2" fill="#e2e8f0" fill-opacity="0.55" />
+  <text x="70" y="720" fill="#e2e8f0" font-family="Arial, Helvetica, sans-serif" font-size="28" opacity="0.92">Sci-Fi | Drama | 2014</text>
+  <text x="70" y="786" fill="#e2e8f0" font-family="Arial, Helvetica, sans-serif" font-size="22" opacity="0.74">Movie Booking System Collection</text>
+</svg>

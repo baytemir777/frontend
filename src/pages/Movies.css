@@ -1,0 +1,121 @@
+﻿.movies-page {
+  width: min(1240px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 4rem;
+}
+
+.movies-hero {
+  margin-bottom: 2rem;
+  padding: 2rem;
+  border-radius: 32px;
+  background:
+    radial-gradient(circle at top right, rgba(255, 107, 44, 0.18), transparent 28%),
+    linear-gradient(180deg, rgba(10, 23, 42, 0.9), rgba(8, 15, 29, 0.78));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.movies-kicker {
+  margin-bottom: 0.75rem;
+  color: #ffc9b0;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.movies-hero h1 {
+  font-size: clamp(2.2rem, 5vw, 4.4rem);
+  line-height: 1;
+  margin-bottom: 0.8rem;
+}
+
+.movies-subtitle {
+  max-width: 58ch;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.4rem;
+}
+
+.movie-card {
+  overflow: hidden;
+  border-radius: 28px;
+  background: rgba(7, 15, 27, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.22);
+  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(255, 167, 127, 0.36);
+  box-shadow: 0 24px 55px rgba(0, 0, 0, 0.28);
+}
+
+.movie-card-image {
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+
+.movie-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.movie-card-body {
+  padding: 1.25rem;
+}
+
+.movie-chip-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.7rem;
+  margin-bottom: 0.9rem;
+}
+
+.movie-chip-row span {
+  color: #ffc9b0;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.movie-card-body h3 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.btn-book {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border-radius: 18px;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-strong) 100%);
+  box-shadow: 0 16px 34px rgba(255, 77, 46, 0.22);
+}
+
+.movies-status {
+  padding: 2rem;
+  border-radius: 24px;
+  text-align: center;
+  color: var(--muted);
+  background: var(--bg-soft);
+}
+
+@media (max-width: 640px) {
+  .movies-page {
+    width: min(100%, calc(100% - 1rem));
+    padding-top: 1rem;
+  }
+
+  .movies-hero {
+    padding: 1.35rem;
+    border-radius: 24px;
+  }
+}
